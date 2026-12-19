@@ -1,0 +1,16 @@
+--------------------------------------------------------------
+
+       cd fsad-program10
+
+2. Install dependencies:
+       npm install
+
+3. Start the development server:
+       npm start
+
+4. Expected terminal output:
+       Compiled successfully!
+       Local: http://localhost:3000
+
+5. Stop the server with Ctrl + C.
+
