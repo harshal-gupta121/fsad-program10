@@ -14,24 +14,15 @@ function Home() {
       <div className="card-grid">
         <div className="info-card blue">
           <h3>Client-Side Routing</h3>
-          // <p>
-          //   URLs stay synchronized with the UI using BrowserRouter, Routes, and
-          //   Route without reloading the page.
-          // </p>
+          
         </div>
         <div className="info-card green">
           <h3>Reusable Components</h3>
-          // <p>
-          //   Each page lives in its own modular file inside src/pages, keeping the
-          //   project clean and easy to maintain.
-          // </p>
+         
         </div>
         <div className="info-card indigo">
           <h3>Fast Navigation</h3>
-          // <p>
-          //   Use the Home, About, and Contact links in the navigation bar above to
-          //   explore each view immediately.
-          // </p>
+          
         </div>
       </div>
     </div>
