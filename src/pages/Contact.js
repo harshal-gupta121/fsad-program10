@@ -7,10 +7,6 @@ function Contact() {
       <p className="lead">
         Have questions or feedback? Reach out using the details below.
       </p>
-      <p>
-        Our team is happy to help with inquiries about this project, coursework
-        examples, or front-end development with React.
-      </p>
 
       <div className="card-grid">
         <div className="info-card indigo">
